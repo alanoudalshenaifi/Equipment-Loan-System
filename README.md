@@ -1,140 +1,62 @@
 # Equipment Loan System
 
-A Java-based Equipment Loan Management System integrated with MySQL, developed to organize equipment inventory, borrowing requests, loan approvals, and return operations through a role-based console application.
+A console-based Java application backed by MySQL for managing equipment and borrowing requests. Developed as a team project for CS 313 (Advanced Programming).
 
-## Overview
-
-The Equipment Loan System provides an organized platform for managing equipment borrowing operations. It allows users to access different functionalities according to their roles while maintaining equipment and loan records in a MySQL database.
-
-The project demonstrates the practical application of Object-Oriented Programming, database connectivity, file handling, exception handling, multithreading, and unit testing.
-
-## Key Features
-
-- User management and role-based access.
-- Equipment registration and management.
-- Equipment search and availability tracking.
-- Borrowing request submission and cancellation.
-- Loan request approval and equipment issuance.
-- Equipment return management.
-- Loan status and borrowing history tracking.
-- Report generation and file export.
-- Input validation and exception handling.
-- Database integration using JDBC.
-- Multithreaded report generation.
-- Unit testing using JUnit.
-
-## User Roles
-
-### Administrator (Admin)
-- Add and update users.
-- Add and update equipment.
-- View users, equipment, and loan records.
-- Generate and export reports.
-
-### Staff
-- View pending borrowing requests.
-- Approve borrowing requests.
-- Issue equipment.
-- Record equipment returns.
-- Update equipment status.
-
-### Borrower (Student)
-- Search for equipment.
-- View available equipment.
-- Submit borrowing requests.
-- Cancel pending requests.
-- View current loans and borrowing history.
-
-## Technologies Used
-
-| Technology | Purpose |
-|---|---|
-| Java 21 | Application development |
-| MySQL | Database management |
-| JDBC | Database connectivity |
-| NetBeans IDE | Development environment |
-| JUnit 5 | Unit testing |
-| Java Collections & Generics | Data management |
-| Java Multithreading | Background report generation |
-| Java File I/O | Report exporting |
-
-## Object-Oriented Programming Concepts
-
-The project applies several object-oriented programming concepts, including:
-
-- Inheritance
-- Abstraction
-- Interfaces
-- Polymorphism
-- Composition
-- Collections and Generics
-- Exception Handling
-
-## Database
-
-MySQL is used to store and manage the system's data, including:
-
-- User information and roles.
-- Equipment records and availability.
-- Borrowing requests and loan details.
-
-JDBC is used to perform database operations between the Java application and MySQL.
-
-## Testing
-
-JUnit tests were implemented to verify borrowing date validation.
-
-The testing process included:
-- Valid borrowing dates.
-- Invalid borrowing dates where the due date is earlier than the request date.
-
-Both documented test cases passed successfully.
+## Features
+- Role-based menus for Admin, Staff and Borrower
+- Equipment management and search
+- Loan request, approval, issue and return
+- Report generation on a separate thread, with CSV export
+- Input validation and exception handling
+- JUnit 5 tests
 
 ## My Contribution
+I worked on `Staff.java` and `Loanable.java`.
 
-As a team member, my assigned responsibilities included:
+## Tech Stack
+Java (JDK 21), MySQL, JDBC (MySQL Connector/J), JUnit 5, NetBeans
 
-- Implementing the `Staff.java` class.
-- Working on the `Loanable.java` interface.
-- Contributing to the staff-related equipment loan management functionality.
+## Project Files
+- [Source code](src/)
+- [Database script](database/)
+- [Project report](docs/Project_Report.pdf)
+- [Class diagram](docs/class-diagram.png)
 
-## Setup and Installation
+## How to Run
+1. Run the SQL script in `database/` using MySQL Workbench.
+2. Open the project in NetBeans and add MySQL Connector/J to the libraries.
+3. Run `EquipmentLoan.java` and enter your MySQL password when asked.
 
-### Requirements
+Demo accounts (sample data only):
 
-- Java JDK 21
-- NetBeans IDE
-- MySQL Server
-- MySQL Workbench
-- MySQL Connector/J
+| Role | Username | Password |
+|---|---|---|
+| Admin | admin | admin123 |
+| Staff | staff1 | staff123 |
+| Borrower | student1 | test123 |
 
-### How to Run
+## Screenshots
 
-1. Clone or download this repository.
-2. Open MySQL Workbench.
-3. Execute the project's SQL script to create the database and tables.
-4. Open the project in NetBeans IDE.
-5. Ensure that MySQL Server is running.
-6. Add the MySQL Connector/J library to the project.
-7. Verify the database connection settings.
-8. Locate the main class: `EquipmentLoan.java`.
-9. Run the project.
+### Main Menu
+![Main Menu](screenshots/01-main-menu.png)
 
-**Note:** Configure database credentials locally. Do not publish passwords or sensitive connection details in the repository.
+### Admin Menu
+![Admin Menu](screenshots/02-admin-menu.png)
 
-## Project Scope
+### Staff Menu
+![Staff Menu](screenshots/03-staff-menu.png)
 
-This project was developed as an academic team project to demonstrate the integration of Java programming concepts and relational database management in a practical equipment loan management application.
+### Borrower Menu
+![Borrower Menu](screenshots/04-borrower-menu.png)
 
-## Future Improvements
+### Equipment Management
+![Equipment Management](screenshots/05-equipment-management.png)
 
-- Develop a graphical user interface (GUI).
-- Implement password hashing and enhanced authentication.
-- Add automated email notifications.
-- Introduce advanced reporting and usage statistics.
-- Improve database validation and management.
+### Borrowing Request
+![Borrowing Request](screenshots/06-borrowing-request.png)
 
-## Acknowledgment
+### Report Generation
+![Report Generation](screenshots/07-report-generation.png)
 
-Developed collaboratively as part of an academic software development project.
-
+### JUnit Testing
+![JUnit Testing](screenshots/08-junit-testing.png)
